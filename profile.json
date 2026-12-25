@@ -12,19 +12,19 @@
   ],
   "runs": [
     {
-      "question": ["Can a tuned 0.6B model beat", "its own best prompt?"],
-      "repo": "LoRASFT", "source": "LoRA SFT report",
-      "answer": ["Yes, here. Tasks solved 3 times out", "of 3 went from 27% to 97%, on 60", "synthetic dev tasks."]
+      "question": ["Can you spot a deepfake", "during a video call?"],
+      "repo": "NCKH", "source": "Deepfake detection README",
+      "answer": ["Yes, while the call is running.", "It checks 25 to 30 frames a second,", "at 35 to 50 ms per frame."]
     },
     {
-      "question": ["Is GraphRAG worth it", "over plain RAG?"],
-      "repo": "GraphRag", "source": "Agent knowledge base report",
-      "answer": ["Not on this corpus. Plain RAG got", "96%, the graph 88%, on 25 questions.", "I recommended plain RAG."]
+      "question": ["Does face recognition", "need a graphics card?"],
+      "repo": "Attendance", "source": "Face attendance README",
+      "answer": ["Not to run it. The models go through", "ONNX Runtime, which also works", "on a normal CPU."]
     },
     {
-      "question": ["What if the tools", "keep failing?"],
-      "repo": "MCP", "source": "MCP gateway report",
-      "answer": ["At a 5% fault rate, retries covered", "all 20 faults. 416 requests,", "none lost."]
+      "question": ["What can a student do", "with a long PDF?"],
+      "repo": "hvnh_exam", "source": "Study assistant README",
+      "answer": ["Hand it to the study assistant.", "Gemini or Groq sums it up", "and answers questions about it."]
     }
   ],
   "titles": {
