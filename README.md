@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Hoàng Quang Đạt, AI engineer in training. An agent answers three questions about my work and cites the report behind each answer.">
+  <img src="assets/hero-light.svg" width="100%" alt="Hoàng Quang Đạt, AI engineer in training. An agent answers three questions about my work and cites the README behind each answer.">
 </picture>
 
 I'm a student learning to build LLM agents. Most of my time goes into retrieval, getting a model to say no when it should, and testing whether a change actually helped. I've also done computer vision, and I write the apps around the models, usually in FastAPI, Spring Boot or Next.js.

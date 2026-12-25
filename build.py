@@ -123,7 +123,7 @@ def hero(names: list[str], c: dict) -> str:
         for j, line in enumerate(run["answer"]):
             line += " [1]" if j == len(run["answer"]) - 1 else ""
             part(3.9 + 0.35 * j, text(10, 290 + 27 * j, line, 20, c["ink"]))
-    out.append(text(10, 402, "A replay, not a live model. Each answer comes from the cited report.", 13, c["soft"]))
+    out.append(text(10, 402, "A replay, not a live model. Each answer comes from the cited README.", 13, c["soft"]))
     label = f"{CONFIG['name']}. " + " ".join(CONFIG["line"]) + " " + " ".join(" ".join(r["question"] + r["answer"]) for r in runs)
     return frame(840, 415, label, css, out)
 
