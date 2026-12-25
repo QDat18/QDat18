@@ -7,6 +7,9 @@ I'm a student learning to build LLM agents. Most of my time goes into retrieval,
 
 ## Things I've built
 
+**MediBrief**<br>
+A team project from the AI20K Build Phase program, where I was tech lead. It reads a diabetes patient's record before a follow-up visit and writes a short summary for the doctor. Every sentence links to its source, and safety warnings come from fixed clinical rules, not from the AI. I built the agent and ran the system in production. On 40 simulated cases it covered 96.7% of the required facts, and 2 doctors and 8 medical and pharmacy students tried it. [Demo](https://c5-app-t111.duckdns.org) (simulated data, needs an account)
+
 **[Real-time deepfake detection](https://github.com/QDat18/NCKH-ITDE)**<br>
 My research project at university. It watches a video call and flags faces that look manipulated, at 25 to 30 frames per second. It won first prize in my faculty and second prize across the university.
 
