@@ -28,7 +28,7 @@ export function ngonNgu(LOI, goi) {
   const ap = () => {
     const t = LOI[tieng]; document.documentElement.lang = tieng; document.title = t.ten;
     for (const e of document.querySelectorAll("[data-t]")) e.textContent = t[e.dataset.t];
-    $("ngonNgu").textContent = tieng === "vi" ? "English" : "Tiếng Việt"; $("ngonNgu").lang = tieng === "vi" ? "en" : "vi"; goi(t, tieng);
+    const kia = tieng === "vi" ? "English" : "Tiếng Việt"; $("ngonNgu").textContent = tieng === "vi" ? "EN" : "VI"; $("ngonNgu").title = kia; $("ngonNgu").setAttribute("aria-label", kia); $("ngonNgu").lang = tieng === "vi" ? "en" : "vi"; goi(t, tieng);
   };
   $("ngonNgu").addEventListener("click", () => { tieng = tieng === "vi" ? "en" : "vi"; ghi("oaq-tieng", tieng); ap(); });
   const nut = $("tieng"); nut.setAttribute("aria-pressed", coTieng); nut.addEventListener("click", () => { coTieng = !coTieng; ghi("oaq-am", coTieng ? "1" : "0"); nut.setAttribute("aria-pressed", coTieng); go(); });

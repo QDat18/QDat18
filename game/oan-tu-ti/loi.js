@@ -1,6 +1,6 @@
 export const LOI = {
   vi: {
-    ten: "Oẳn tù tì", tro1: "Ô ăn quan", tro2: "Ca rô", tro3: "Oẳn tù tì", luatNut: "Luật chơi", amThanh: "Âm thanh", vanMoi: "Ván mới", ban: "Bạn", ti: "Tí",
+    ten: "Oẳn tù tì", tro1n: "Ô ăn quan", tro2n: "Ca rô", tro3n: "Oẳn tù tì", tro1: "Ô ăn quan", tro2: "Ca rô", tro3: "Oẳn tù tì", luatNut: "Luật chơi", amThanh: "Âm thanh", vanMoi: "Ván mới", ban: "Bạn", ti: "Tí",
     kieu: ["Búa", "Kéo", "Bao"], ho: ["Oẳn", "tù", "tì!"], raGi: "Bạn ra gì?", chon: "Chọn búa, kéo hoặc bao.", dangHo: "Oẳn tù tì!", tiSo: (a, b) => `Bạn ${a}, Tí ${b}`,
     luot: (a, b, k, d, trung) => `Bạn ra ${LOI.vi.kieu[a].toLowerCase()}, Tí ra ${LOI.vi.kieu[b].toLowerCase()}. ${k > 0 ? "Bạn thắng lượt này." : k < 0 ? "Tí thắng lượt này." : "Hòa."} ${d < 0 ? "Tí chưa đoán được gì." : `Tí đoán bạn ra ${LOI.vi.kieu[d].toLowerCase()}: ${trung ? "đúng" : "sai"}.`}`,
     thang: "Bạn thắng ván này!", thua: "Tí thắng ván này!", kq: (a, b, tl) => `${a} – ${b}. Tí đoán trúng ${tl}% số lần nó đoán.`,
@@ -11,7 +11,7 @@ export const LOI = {
     ve: `<h2>Tí học thế nào</h2><p>Tí có 14 cách đoán chạy cùng lúc. Có cách nhìn xem bạn thích kiểu nào, có cách nhớ bạn thường làm gì sau khi thua, có cách tìm chuỗi lặp lại. Sau mỗi lượt, cách nào đoán sát thì được Tí tin hơn, cách nào đoán sai thì mất tin. Đây là kiểu học trực tuyến: Tí học từng lượt một, không được dạy trước.</p><p>Tí chọn xong trước khi nhìn nút bạn bấm, nên không ăn gian. Muốn thắng Tí thì hãy ra thật ngẫu nhiên. Khi đó không ai có lợi thế, mỗi bên thắng khoảng một phần ba số lượt.</p><p>Các lượt đã chơi chỉ được lưu trong trình duyệt của bạn, không gửi đi đâu.</p>`
   },
   en: {
-    ten: "Rock paper scissors", tro1: "Ô ăn quan", tro2: "Five in a row", tro3: "Rock paper scissors", luatNut: "Rules", amThanh: "Sound", vanMoi: "New game", ban: "You", ti: "Tí",
+    ten: "Rock paper scissors", tro1n: "Ô ăn quan", tro2n: "Five in row", tro3n: "Rock paper", tro1: "Ô ăn quan", tro2: "Five in a row", tro3: "Rock paper scissors", luatNut: "Rules", amThanh: "Sound", vanMoi: "New game", ban: "You", ti: "Tí",
     kieu: ["Rock", "Scissors", "Paper"], ho: ["Oẳn", "tù", "tì!"], raGi: "Your pick", chon: "Pick rock, scissors or paper.", dangHo: "Oẳn tù tì!", tiSo: (a, b) => `You ${a}, Tí ${b}`,
     luot: (a, b, k, d, trung) => `You played ${LOI.en.kieu[a].toLowerCase()}, Tí played ${LOI.en.kieu[b].toLowerCase()}. ${k > 0 ? "Your point." : k < 0 ? "Tí's point." : "A tie."} ${d < 0 ? "Tí had no guess yet." : `Tí guessed ${LOI.en.kieu[d].toLowerCase()} from you: ${trung ? "right" : "wrong"}.`}`,
     thang: "You win the game!", thua: "Tí wins the game!", kq: (a, b, tl) => `${a} – ${b}. ${tl}% of Tí's guesses were right.`,

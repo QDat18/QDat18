@@ -11,13 +11,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 :focus-visible { outline: 3px solid var(--diep); outline-offset: 2px; box-shadow: 0 0 0 6px var(--muc); }
 
 /* Trên máy tính cả bàn chơi nằm gọn trong một màn hình */
-header, main { width: min(100%, max(560px, (100dvh - 290px) * 1.538)); max-width: 1200px; margin: 0 auto; }
-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px 8px; }
-h1 { margin: 0; font: 700 1.75rem/1.2 var(--tay); }
-nav { display: flex; gap: 4px; }
-nav a, nav button { display: grid; place-items: center; min-height: 44px; min-width: 44px; padding: 0 10px; background: none; border: 0; border-radius: 10px; font-size: 1rem; text-decoration: none; }
-nav a:hover, nav button:hover { text-decoration: underline; }
-#tieng[aria-pressed="false"] { text-decoration: line-through; opacity: .75; }
+header, main { width: min(100%, max(560px, (100dvh - 246px) * 1.538)); max-width: 1200px; margin: 0 auto; }
 
 #san { position: relative; overflow: hidden; border: 3px solid var(--vien); border-radius: 6px; user-select: none; -webkit-user-select: none; touch-action: pan-y; }
 #tranh { display: block; width: 100%; height: auto; font-family: var(--tay); }
@@ -48,10 +42,14 @@ nav a:hover, nav button:hover { text-decoration: underline; }
 .caiDat { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 24px; padding: 10px 16px 0; }
 fieldset { border: 0; margin: 0; padding: 0; display: flex; align-items: center; flex-wrap: wrap; }
 legend { float: left; padding: 0 8px 0 0; }
-.caiDat label { position: relative; min-height: 44px; min-width: 44px; padding: 0 12px; display: grid; place-items: center; cursor: pointer; border: 2.5px solid transparent; border-radius: 10px; }
+/* Cùng kiểu với thanh chọn trò: một dải nền, mục đang chọn là ô sáng */
+.caiDat label { position: relative; display: grid; min-height: 44px; min-width: 44px; padding: 4px 1px; cursor: pointer; background: color-mix(in srgb, var(--muc) 13%, transparent); }
+.caiDat label:first-of-type { padding-left: 4px; border-radius: 14px 0 0 14px; } .caiDat label:last-of-type { padding-right: 4px; border-radius: 0 14px 14px 0; }
+.caiDat label span { display: grid; place-items: center; padding: 0 13px; border-radius: 10px; transition: background-color .2s; }
 .caiDat input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
-.caiDat label:has(:checked) { background: var(--trang); border-color: var(--vien); font-weight: 600; }
-.caiDat label:has(:focus-visible) { outline: 3px solid var(--diep); box-shadow: 0 0 0 6px var(--muc); }
+.caiDat label:hover span { background: color-mix(in srgb, var(--trang) 45%, transparent); }
+.caiDat label :checked + span { background: var(--trang); font-weight: 600; }
+.caiDat label:has(:focus-visible) span { outline: 3px solid var(--diep); box-shadow: 0 0 0 6px var(--muc); }
 #vanMoi { background: none; color: inherit; }
 
 .bai { background: var(--trang); border: 3px solid var(--vien); border-radius: 6px; margin: 48px 16px 0; padding: 24px clamp(16px, 4vw, 40px) 28px; scroll-margin-top: 16px; }
@@ -79,12 +77,11 @@ th:first-child, td:first-child { text-align: left; padding-left: 0; }
 
 @media (max-width: 640px) {
   header, main { width: 100%; }
-  header { padding: 6px 8px 4px 12px; } h1 { font-size: 1.375rem; white-space: nowrap; } nav { gap: 0; } nav a, nav button { font-size: .875rem; padding: 0 7px; }
   #san { border-left: 0; border-right: 0; border-radius: 0; }
   #bong { font-size: .875rem; padding: 4px 9px; border-radius: 12px 12px 12px 3px; }
   #huong button { width: 50px; height: 50px; }
   #trangThai { font-size: 1.0625rem; padding-top: 8px; }
   #ketQua { padding: 12px; gap: 10px; grid-template-columns: 90px 1fr; } #kqTo { font-size: 1.25rem; }
-  .caiDat label { padding: 0 9px; } .caiDat { font-size: 1rem; }
+  .caiDat label span { padding: 0 9px; } .caiDat { font-size: 1rem; }
   .bai { margin: 32px 8px 0; }
 }

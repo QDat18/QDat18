@@ -309,7 +309,7 @@
     t = LOI[tieng]; document.documentElement.lang = tieng;
     for (const e of document.querySelectorAll("[data-t]")) e.textContent = t[e.dataset.t];
     $("cacO").setAttribute("aria-label", t.banCo); $("trai").setAttribute("aria-label", t.raiTrai); $("phai").setAttribute("aria-label", t.raiPhai);
-    $("ngonNgu").textContent = t.ngonNguKia; $("ngonNgu").lang = tieng === "vi" ? "en" : "vi";
+    $("ngonNgu").textContent = tieng === "vi" ? "EN" : "VI"; $("ngonNgu").title = t.ngonNguKia; $("ngonNgu").setAttribute("aria-label", t.ngonNguKia); $("ngonNgu").lang = tieng === "vi" ? "en" : "vi";
     $("luat").innerHTML = t.luat; $("ve").innerHTML = t.ve(bang(), bieuDo(), SO_DO, SO_DO.hoc);
   }
   $("ngonNgu").addEventListener("click", () => {

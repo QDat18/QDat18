@@ -1,6 +1,6 @@
 export const LOI = {
   vi: {
-    ten: "Cờ ca rô", tro1: "Ô ăn quan", tro2: "Ca rô", tro3: "Oẳn tù tì", luatNut: "Luật chơi", amThanh: "Âm thanh", lui: "Đi lại", nhin: "Nhìn từ trên", vanMoi: "Ván mới",
+    ten: "Cờ ca rô", tro1n: "Ô ăn quan", tro2n: "Ca rô", tro3n: "Oẳn tù tì", tro1: "Ô ăn quan", tro2: "Ca rô", tro3: "Oẳn tù tì", luatNut: "Luật chơi", amThanh: "Âm thanh", lui: "Đi lại", nhin: "Nhìn từ trên", vanMoi: "Ván mới",
     muc: "Tí chơi mức", de: "Dễ", vua: "Vừa", kho: "Khó", hoc: "Tự học", diTruoc: "Ván sau đi trước", ban: "Bạn", ti: "Tí", banCo: "Bàn ca rô",
     luotBan: (q) => `Đến lượt bạn. Bạn cầm ${q === 1 ? "X đỏ" : "O xanh"}.`, nghi: "Tí đang nghĩ.", loi: "Tí gặp trục trặc. Hãy tải lại trang.",
     thang: "Bạn thắng!", thua: "Tí thắng!", hoa: "Hòa!", kq: (n) => `Ván này đi hết ${n} nước.`,
@@ -16,7 +16,7 @@ export const LOI = {
     truc: "Tỉ lệ điểm khi gặp mức Vừa, qua từng vòng tự đấu", cot: ["Cặp đấu", "Số ván", "Thắng", "Hòa", "Thua"], gap: "gặp", ten2: { hoc: "Tự học", hoc0: "Chỉ có mạng, tắt luật", kho: "Khó", vua: "Vừa" }
   },
   en: {
-    ten: "Five in a row", tro1: "Ô ăn quan", tro2: "Five in a row", tro3: "Rock paper scissors", luatNut: "Rules", amThanh: "Sound", lui: "Undo", nhin: "View from above", vanMoi: "New game",
+    ten: "Five in a row", tro1n: "Ô ăn quan", tro2n: "Five in row", tro3n: "Rock paper", tro1: "Ô ăn quan", tro2: "Five in a row", tro3: "Rock paper scissors", luatNut: "Rules", amThanh: "Sound", lui: "Undo", nhin: "View from above", vanMoi: "New game",
     muc: "Tí plays", de: "Easy", vua: "Medium", kho: "Hard", hoc: "Self-taught", diTruoc: "First next game", ban: "You", ti: "Tí", banCo: "Board",
     luotBan: (q) => `Your turn. You play the ${q === 1 ? "red X" : "green O"}.`, nghi: "Tí is thinking.", loi: "Something went wrong. Please reload the page.",
     thang: "You win!", thua: "Tí wins!", hoa: "A draw!", kq: (n) => `The game took ${n} moves.`,

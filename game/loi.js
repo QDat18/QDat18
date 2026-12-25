@@ -1,7 +1,7 @@
 /* Chữ trên trang, tiếng Việt và tiếng Anh. Bot tên là Tí. */
 var LOI = {
   vi: {
-    ten: "Ô ăn quan", tro1: "Ô ăn quan", tro2: "Ca rô", tro3: "Oẳn tù tì", ti: "Tí", ban: "Bạn", ngonNguKia: "English", banCo: "Bàn chơi", luatNut: "Luật chơi", amThanh: "Âm thanh",
+    ten: "Ô ăn quan", tro1n: "Ô ăn quan", tro2n: "Ca rô", tro3n: "Oẳn tù tì", tro1: "Ô ăn quan", tro2: "Ca rô", tro3: "Oẳn tù tì", ti: "Tí", ban: "Bạn", ngonNguKia: "English", banCo: "Bàn chơi", luatNut: "Luật chơi", amThanh: "Âm thanh",
     raiTrai: "Rải sang trái", raiPhai: "Rải sang phải", vanMoi: "Ván mới", muc: "Tí chơi mức", de: "Dễ", vua: "Vừa", kho: "Khó", hoc: "Tự học", diTruoc: "Ván sau đi trước",
     chonO: "Đến lượt bạn. Chọn một ô ở hàng dưới.", chonHuong: (n) => `Bốc ${n} quân. Rải sang bên nào?`, botNghi: "Tí đang nghĩ.", botDi: "Tí đang rải.", banDi: "Bạn đang rải.",
     an: (ai, n) => `${ai ? "Tí" : "Bạn"} ăn ${n} điểm.`,
@@ -31,7 +31,7 @@ var LOI = {
     cot: ["Cặp đấu", "Số ván", "Thắng", "Hòa", "Thua"], ngaunhien: "Đi ngẫu nhiên", gap: "gặp"
   },
   en: {
-    ten: "Ô ăn quan", tro1: "Ô ăn quan", tro2: "Five in a row", tro3: "Rock paper scissors", ti: "Tí", ban: "You", ngonNguKia: "Tiếng Việt", banCo: "Board", luatNut: "Rules", amThanh: "Sound",
+    ten: "Ô ăn quan", tro1n: "Ô ăn quan", tro2n: "Five in row", tro3n: "Rock paper", tro1: "Ô ăn quan", tro2: "Five in a row", tro3: "Rock paper scissors", ti: "Tí", ban: "You", ngonNguKia: "Tiếng Việt", banCo: "Board", luatNut: "Rules", amThanh: "Sound",
     raiTrai: "Sow left", raiPhai: "Sow right", vanMoi: "New game", muc: "Tí plays", de: "Easy", vua: "Medium", kho: "Hard", hoc: "Self-taught", diTruoc: "First next game",
     chonO: "Your turn. Pick a square in the bottom row.", chonHuong: (n) => `${n} in hand. Which way?`, botNghi: "Tí is thinking.", botDi: "Tí is sowing.", banDi: "You are sowing.",
     an: (ai, n) => `${ai ? "Tí captures" : "You capture"} ${n} points.`,

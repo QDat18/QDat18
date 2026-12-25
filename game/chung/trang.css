@@ -1,13 +1,25 @@
 /* Phần thêm cho các trang 3D, dùng cùng style.css */
-.tro { display: flex; justify-content: center; gap: 4px; padding: 8px 8px 0; }
-.tro a { display: grid; place-items: center; min-height: 44px; padding: 0 16px; border: 2.5px solid transparent; border-radius: 10px; text-decoration: none; font-weight: 600; }
-.tro a:hover { text-decoration: underline; }
-.tro a[aria-current] { background: var(--trang); border-color: var(--vien); }
+/* Thanh đầu trang (dau.js): chọn trò bên trái, nút phụ bên phải */
+.dau { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; }
+.chonTro { display: flex; gap: 2px; padding: 4px; border-radius: 16px; background: color-mix(in srgb, var(--muc) 13%, transparent); }
+.chonTro a { display: flex; flex-direction: row; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px 0 10px; border-radius: 12px; font-size: 1rem; font-weight: 600; text-decoration: none; white-space: nowrap; transition: background-color .2s; }
+.chonTro a:hover { text-decoration: none; background: color-mix(in srgb, var(--trang) 45%, transparent); }
+.chonTro a[aria-current] { background: var(--trang); view-transition-name: tro-dang-chon; }
+.chonTro a:active { opacity: .7; }
+.chonTro svg { width: 28px; height: 28px; flex: none; }
+.chonTro .ngan { display: none; }
+.phu { display: flex; gap: 2px; }
+.phu > * { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 12px; background: none; color: inherit; font-weight: 700; font-size: .9375rem; text-decoration: none; transition: background-color .2s; }
+.phu > *:hover { background: color-mix(in srgb, var(--trang) 45%, transparent); } .phu > *:active { opacity: .6; }
+.phu svg { width: 24px; height: 24px; }
+#tieng .tat, #tieng[aria-pressed="false"] .bat { display: none; } #tieng[aria-pressed="false"] .tat { display: inline; }
+/* Đổi trò thì ô sáng trượt sang trò mới (trình duyệt chưa hỗ trợ thì đổi trang bình thường) */
+@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } ::view-transition-group(*) { animation-duration: .28s; animation-timing-function: cubic-bezier(.32, .72, 0, 1); } }
 
 .trang3d header, .trang3d main { width: 100%; max-width: 1200px; }
-.san3d { position: relative; overflow: hidden; border: 3px solid var(--vien); border-radius: 6px; margin: 0 16px; height: clamp(400px, calc(100dvh - 300px), 820px); background: var(--giay); user-select: none; -webkit-user-select: none; }
+.san3d { position: relative; overflow: hidden; border: 3px solid var(--vien); border-radius: 6px; margin: 0 16px; height: clamp(400px, calc(100dvh - 254px), 820px); background: var(--giay); user-select: none; -webkit-user-select: none; }
 .san3d canvas { display: block; width: 100%; height: 100%; }
-.san3d #bong { transform: translate(18px, -100%); transform-origin: 0 100%; max-width: 46%; width: max-content; z-index: 2; }
+.san3d #bong { transform: translate(18px, -100%); transform-origin: 0 100%; max-width: 37%; width: max-content; z-index: 2; }
 .san3d #bong:empty { transform: translate(18px, -100%) scale(.8); }
 .san3d .kq { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); width: max-content; max-width: calc(100% - 16px); background: var(--trang); border: 3px solid var(--vien); border-radius: 10px; padding: 10px 12px 10px 18px; display: grid; grid-template-columns: 1fr auto; column-gap: 20px; align-items: center; z-index: 3; }
 .san3d .kq #kqNho { margin: 0; grid-column: 1; } .san3d .kq .chinh { grid-area: 1 / 2 / 3; }
@@ -28,9 +40,12 @@
 .anNhin { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 @media (max-width: 640px) {
-  .trang3d h1 { font-size: 1.25rem; white-space: normal; } .trang3d header nav button { white-space: nowrap; }
-  .tro { gap: 0; padding: 4px 4px 0; } .tro a { padding: 0 9px; font-size: .875rem; }
-  .san3d { margin: 0; border-left: 0; border-right: 0; border-radius: 0; height: clamp(360px, calc(100dvh - 330px), 132vw); }
+  .dau { padding: 6px 6px; gap: 4px; } .chonTro { flex: 1; min-width: 0; padding: 3px; border-radius: 14px; gap: 0; }
+  .chonTro a { flex: 1 1 0; min-width: 0; flex-direction: column; justify-content: center; gap: 1px; padding: 3px 0; min-height: 48px; font-size: .75rem; line-height: 1.2; } .chonTro svg { width: 24px; height: 24px; }
+  .chonTro .dai { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } .chonTro .ngan { display: block; }
+  .san3d { margin: 0; border-left: 0; border-right: 0; border-radius: 0; height: clamp(360px, calc(100dvh - 288px), 132vw); }
+  .san3d #bong { transform: translate(6px, -100%); max-width: 34%; }
   .san3d .kq { bottom: 8px; } .san3d #kqTo { font-size: 1.125rem; } .san3d #kqNho { font-size: .8125rem; }
   .goc { right: 6px; top: 6px; } .goc button { padding: 0 10px; font-size: .875rem; }
 }
+@media (max-width: 359px) { .caiDat legend { float: none; width: 100%; text-align: center; padding: 0 0 4px; } fieldset { justify-content: center; } .chonTro .ngan { display: none; } .chonTro svg { width: 28px; height: 28px; } }
