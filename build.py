@@ -1,14 +1,14 @@
-"""Vẽ lại banner động và mục "Latest pushes" từ dữ liệu công khai trên GitHub. Chỉ dùng thư viện chuẩn.
+"""Vẽ lại banner động từ dữ liệu công khai trên GitHub. Chỉ dùng thư viện chuẩn.
 
 Chạy: python build.py
 Sửa câu hỏi, câu trả lời, nhóm repo trong profile.json. Không gọi mô hình AI nào.
 Hình ván Ô ăn quan do game/tools/ve-van.js vẽ riêng, không đổi theo ngày.
+Con rắn ăn ô đóng góp do Platane/snk vẽ trong workflow "Update profile".
 """
 
 import json
 import math
 import os
-import re
 import urllib.request
 from html import escape
 from pathlib import Path
@@ -136,23 +136,10 @@ def frame(w: int, h: int, label: str, css: Css, out: list[str]) -> str:
     )
 
 
-def latest(found: list[dict]) -> str:
-    rows = []
-    for repo in found[:5]:
-        title = next((v for k, v in CONFIG["titles"].items() if k.lower() in repo["name"].lower()), repo["name"])
-        rows.append(f"- [{title}]({repo['html_url']}), {repo['pushed_at'][:10]}")
-    return "\n".join(rows)
-
-
 def main() -> None:
-    found = repos()
-    names = [r["name"] for r in found]
+    names = [r["name"] for r in repos()]
     for theme, colors in THEMES.items():
         (HERE / f"assets/hero-{theme}.svg").write_text(hero(names, colors), encoding="utf-8", newline="\n")
-    readme = HERE / "README.md"
-    old = readme.read_text(encoding="utf-8")
-    new = re.sub(r"(<!-- latest -->\n).*?(\n<!-- /latest -->)", lambda m: m[1] + latest(found) + m[2], old, flags=re.S)
-    readme.write_text(new, encoding="utf-8", newline="\n")
     print(f"{len(names)} repo")
 
 

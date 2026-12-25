@@ -19,16 +19,6 @@ A class team project that checks people in by camera. I trained MobileNetV2 and 
 **[Study assistant](https://github.com/QDat18/ai-exam-platform)**<br>
 Part of an online exam site I wrote for students at my university. Upload a PDF or Word file and it cleans up the text, then uses Llama 3.3 on Groq to summarize it and answer questions about it. [Demo](https://hvnh-exam.vercel.app/login) (needs an account)
 
-## Latest pushes
-
-<!-- latest -->
-- [Face recognition for attendance](https://github.com/QDat18/face-recognition-attendance), 2026-12-25
-- [Capstone agent product](https://github.com/QDat18/K5-L3A-Track3-Day28-HoangQuangDat-2A202603808-Capstone-Product), 2026-12-15
-- [SplitDebt](https://github.com/QDat18/SplitDebt), 2026-12-15
-- [Vietnamese voice agent](https://github.com/QDat18/K5-L3A-Track3-Day26-HoangQuangDat-2A202603808-VoiceAgent), 2026-12-12
-- [MCP and AI gateway](https://github.com/QDat18/K5-L3A-Track3-Day24-HoangQuangDat-2A202603808-MCP-A2A-AI-Gateway), 2026-12-10
-<!-- /latest -->
-
 ## Play a round
 
 Ô ăn quan is a Vietnamese folk game, usually played on the ground with pebbles. I made a version you can play in the browser against a kid named Tí. On the Self-taught level he uses a tiny neural network that learned by playing 200,160 games against itself. It's about even with my hand-written hard bot. Going first helps a lot, so let him start if you want a real fight.
@@ -52,3 +42,8 @@ Two more games are in 3D, and Tí thinks differently in each.
     <td valign="top"><b><a href="https://qdat18.github.io/QDat18/game/oan-tu-ti/">Rock paper scissors</a></b><br>Tí starts out knowing nothing and learns your habits while you play. After each round you can see what it expected. Play truly at random and it has no edge.</td>
   </tr>
 </table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img src="assets/snake-light.svg" width="100%" alt="A red snake crawls over my GitHub contribution graph and eats the squares.">
+</picture>

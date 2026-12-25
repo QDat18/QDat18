@@ -26,13 +26,5 @@
       "repo": "ai-exam-platform", "source": "Study assistant README",
       "answer": ["Hand it to the study assistant.", "Llama 3.3 on Groq sums it up", "and answers questions about it."]
     }
-  ],
-  "titles": {
-    "Capstone": "Capstone agent product", "SplitDebt": "SplitDebt", "VoiceAgent": "Vietnamese voice agent", "MCP": "MCP and AI gateway",
-    "Self-Improving": "Self-improving agent", "PostTraining": "Post-training with GRPO and DAPO", "LoRASFT": "LoRA SFT on a 0.6B model",
-    "AdvancedAgentEvaluation": "Agent evaluation and benchmarking", "SyntheticDataset": "Synthetic dataset lab",
-    "MemorySystems": "Agent memory systems", "GraphRag": "GraphRAG and knowledge graphs", "AgenticArena": "Agentic arena",
-    "realtime-deepfake": "Real-time deepfake detection", "face-recognition": "Face recognition for attendance", "ai-exam-platform": "AI exam platform",
-    "ecommerce-backend": "E-commerce backend", "coffee-shop": "Coffee shop platform", "smart-office": "Smart office simulation", "Apple_Store": "Apple store site"
-  }
+  ]
 }
