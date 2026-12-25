@@ -10,23 +10,23 @@ I'm a student learning to build LLM agents. Most of my time goes into retrieval,
 **MediBrief**<br>
 A team project from the AI20K Build Phase program, where I was tech lead. It reads a diabetes patient's record before a follow-up visit and writes a short summary for the doctor. Every sentence links to its source, and safety warnings come from fixed clinical rules, not from the AI. I built the agent and ran the system in production. On 40 simulated cases it covered 96.7% of the required facts, and 2 doctors and 8 medical and pharmacy students tried it. [Demo](https://c5-app-t111.duckdns.org) (simulated data, needs an account)
 
-**[Real-time deepfake detection](https://github.com/QDat18/NCKH-ITDE)**<br>
+**[Real-time deepfake detection](https://github.com/QDat18/realtime-deepfake-detection)**<br>
 My research project at university. It watches a video call and flags faces that look manipulated, at 25 to 30 frames per second. It won first prize in my faculty and second prize across the university.
 
-**[Face recognition for attendance](https://github.com/QDat18/Attendance_tracking)**<br>
+**[Face recognition for attendance](https://github.com/QDat18/face-recognition-attendance)**<br>
 A class team project that checks people in by camera. I trained MobileNetV2 and ResNet-50 with ArcFace loss, then moved the models to ONNX Runtime so they run on a normal CPU. It can recognize several faces at once.
 
-**[Study assistant](https://github.com/QDat18/hvnh_exam)**<br>
-Part of an online exam site I wrote for students at my university. Upload a PDF or Word file and it cleans up the text, then uses Gemini or Groq to summarize it and answer questions about it. [Demo](https://hvnh-exam.vercel.app/login) (needs an account)
+**[Study assistant](https://github.com/QDat18/ai-exam-platform)**<br>
+Part of an online exam site I wrote for students at my university. Upload a PDF or Word file and it cleans up the text, then uses Llama 3.3 on Groq to summarize it and answer questions about it. [Demo](https://hvnh-exam.vercel.app/login) (needs an account)
 
 ## Latest pushes
 
 <!-- latest -->
+- [Face recognition for attendance](https://github.com/QDat18/face-recognition-attendance), 2026-12-25
 - [Capstone agent product](https://github.com/QDat18/K5-L3A-Track3-Day28-HoangQuangDat-2A202603808-Capstone-Product), 2026-12-15
 - [SplitDebt](https://github.com/QDat18/SplitDebt), 2026-12-15
 - [Vietnamese voice agent](https://github.com/QDat18/K5-L3A-Track3-Day26-HoangQuangDat-2A202603808-VoiceAgent), 2026-12-12
 - [MCP and AI gateway](https://github.com/QDat18/K5-L3A-Track3-Day24-HoangQuangDat-2A202603808-MCP-A2A-AI-Gateway), 2026-12-10
-- [Self-improving agent](https://github.com/QDat18/K5-L3A-Track3-Day23-HoangQuangDat-2A202603808-Self-Improving-Agents), 2026-12-09
 <!-- /latest -->
 
 ## Play a round

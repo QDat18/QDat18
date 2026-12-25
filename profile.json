@@ -7,30 +7,32 @@
     {"label": "Agents", "x": 745, "y": 100, "match": ["ReactLoop", "AgenticArena", "MCP", "Self-Improving", "Capstone", "AoAshi", "SDLC", "PoCtoPilot", "Codelab", "AIFoundation"]},
     {"label": "Evaluation and safety", "x": 758, "y": 235, "match": ["Evaluation", "Benchmark", "Guardrails"]},
     {"label": "Fine-tuning", "x": 705, "y": 350, "match": ["LoRA", "PostTraining", "SyntheticDataset"]},
-    {"label": "Voice and vision", "x": 545, "y": 350, "match": ["VoiceAgent", "NCKH", "Attendance"]},
+    {"label": "Voice and vision", "x": 545, "y": 350, "match": ["VoiceAgent", "deepfake", "face-recognition"]},
     {"label": "Apps", "x": 510, "y": 225, "match": [""]}
   ],
   "runs": [
     {
       "question": ["Can you spot a deepfake", "during a video call?"],
-      "repo": "NCKH", "source": "Deepfake detection README",
-      "answer": ["Yes, while the call is running.", "It checks 25 to 30 frames a second,", "at 35 to 50 ms per frame."]
+      "repo": "deepfake", "source": "Deepfake detection README",
+      "answer": ["Yes, while the call is running.", "It checks 25 to 30 frames a second,", "at about 35 ms per frame."]
     },
     {
       "question": ["Does face recognition", "need a graphics card?"],
-      "repo": "Attendance", "source": "Face attendance README",
+      "repo": "face-recognition", "source": "Face attendance README",
       "answer": ["Not to run it. The models go through", "ONNX Runtime, which also works", "on a normal CPU."]
     },
     {
       "question": ["What can a student do", "with a long PDF?"],
-      "repo": "hvnh_exam", "source": "Study assistant README",
-      "answer": ["Hand it to the study assistant.", "Gemini or Groq sums it up", "and answers questions about it."]
+      "repo": "ai-exam-platform", "source": "Study assistant README",
+      "answer": ["Hand it to the study assistant.", "Llama 3.3 on Groq sums it up", "and answers questions about it."]
     }
   ],
   "titles": {
     "Capstone": "Capstone agent product", "SplitDebt": "SplitDebt", "VoiceAgent": "Vietnamese voice agent", "MCP": "MCP and AI gateway",
     "Self-Improving": "Self-improving agent", "PostTraining": "Post-training with GRPO and DAPO", "LoRASFT": "LoRA SFT on a 0.6B model",
     "AdvancedAgentEvaluation": "Agent evaluation and benchmarking", "SyntheticDataset": "Synthetic dataset lab",
-    "MemorySystems": "Agent memory systems", "GraphRag": "GraphRAG and knowledge graphs", "AgenticArena": "Agentic arena"
+    "MemorySystems": "Agent memory systems", "GraphRag": "GraphRAG and knowledge graphs", "AgenticArena": "Agentic arena",
+    "realtime-deepfake": "Real-time deepfake detection", "face-recognition": "Face recognition for attendance", "ai-exam-platform": "AI exam platform",
+    "ecommerce-backend": "E-commerce backend", "coffee-shop": "Coffee shop platform", "smart-office": "Smart office simulation", "Apple_Store": "Apple store site"
   }
 }
