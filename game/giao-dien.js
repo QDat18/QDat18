@@ -266,7 +266,7 @@
   $("trai").addEventListener("click", () => rai(-1));
   $("phai").addEventListener("click", () => rai(1));
   document.addEventListener("keydown", (e) => {
-    if (e.ctrlKey || e.metaKey || e.altKey || e.target.matches("input")) return;
+    if (e.ctrlKey || e.metaKey || e.altKey || (e.key.startsWith("Arrow") && e.target.matches("input"))) return; // mũi tên trên nút chọn mức vẫn để đổi mức
     if (e.key >= "1" && e.key <= "5") { const i = +e.key; if (chon !== i) chonO(i); nutO[i].focus({ preventScroll: true }); }
     else if (e.key === "Escape" && chon) chonO(chon);
     else if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
