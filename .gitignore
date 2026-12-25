@@ -1,0 +1,7 @@
+.env
+.claude/
+__pycache__/
+xem-thu.html
+/tools/
+docs/PROGRESS.md
+docs/lua-chon-mo-hinh.md

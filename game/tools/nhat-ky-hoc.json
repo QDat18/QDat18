@@ -1,0 +1,166 @@
+{
+ "soVan": 200160,
+ "soTrongSo": 14785,
+ "vong": [
+  {
+   "vong": 1,
+   "the": 157109,
+   "sai": 0.4309,
+   "gapVua": 66,
+   "gapSau4": 23.1,
+   "giay": 4
+  },
+  {
+   "vong": 2,
+   "the": 173478,
+   "sai": 0.4107,
+   "gapVua": 72.3,
+   "gapSau4": 35,
+   "giay": 15
+  },
+  {
+   "vong": 3,
+   "the": 203356,
+   "sai": 0.3956,
+   "gapVua": 67.3,
+   "gapSau4": 39.8,
+   "giay": 29
+  },
+  {
+   "vong": 4,
+   "the": 214188,
+   "sai": 0.3829,
+   "gapVua": 74.4,
+   "gapSau4": 45,
+   "giay": 43
+  },
+  {
+   "vong": 5,
+   "the": 219450,
+   "sai": 0.3481,
+   "gapVua": 83.1,
+   "gapSau4": 47.3,
+   "giay": 58
+  },
+  {
+   "vong": 6,
+   "the": 214397,
+   "sai": 0.3335,
+   "gapVua": 79.4,
+   "gapSau4": 56,
+   "giay": 73
+  },
+  {
+   "vong": 7,
+   "the": 203453,
+   "sai": 0.314,
+   "gapVua": 82.7,
+   "gapSau4": 56.5,
+   "giay": 96
+  },
+  {
+   "vong": 8,
+   "the": 193852,
+   "sai": 0.2974,
+   "gapVua": 85,
+   "gapSau4": 52.7,
+   "giay": 119
+  },
+  {
+   "vong": 9,
+   "the": 195054,
+   "sai": 0.2944,
+   "gapVua": 78.5,
+   "gapSau4": 58.1,
+   "giay": 141
+  },
+  {
+   "vong": 10,
+   "the": 219888,
+   "sai": 0.2828,
+   "gapVua": 84.4,
+   "gapSau4": 52.7,
+   "giay": 165
+  },
+  {
+   "vong": 11,
+   "the": 191572,
+   "sai": 0.289,
+   "gapVua": 84.2,
+   "gapSau4": 58.1,
+   "giay": 189
+  },
+  {
+   "vong": 12,
+   "the": 190403,
+   "sai": 0.2863,
+   "gapVua": 81.9,
+   "gapSau4": 59,
+   "giay": 213
+  },
+  {
+   "vong": 13,
+   "the": 185069,
+   "sai": 0.2852,
+   "gapVua": 84,
+   "gapSau4": 55.6,
+   "giay": 234
+  },
+  {
+   "vong": 14,
+   "the": 191465,
+   "sai": 0.2831,
+   "gapVua": 86.3,
+   "gapSau4": 55,
+   "giay": 258
+  },
+  {
+   "vong": 15,
+   "the": 198342,
+   "sai": 0.2848,
+   "gapVua": 83.8,
+   "gapSau4": 58.5,
+   "giay": 282
+  },
+  {
+   "vong": 16,
+   "the": 190306,
+   "sai": 0.2886,
+   "gapVua": 82.1,
+   "gapSau4": 55.4,
+   "giay": 306
+  },
+  {
+   "vong": 17,
+   "the": 194398,
+   "sai": 0.2918,
+   "gapVua": 86.5,
+   "gapSau4": 59.8,
+   "giay": 327
+  },
+  {
+   "vong": 18,
+   "the": 203723,
+   "sai": 0.3006,
+   "gapVua": 84,
+   "gapSau4": 60,
+   "giay": 350
+  },
+  {
+   "vong": 19,
+   "the": 198781,
+   "sai": 0.298,
+   "gapVua": 83.1,
+   "gapSau4": 53.8,
+   "giay": 371
+  },
+  {
+   "vong": 20,
+   "the": 193628,
+   "sai": 0.2985,
+   "gapVua": 84.6,
+   "gapSau4": 59.6,
+   "giay": 393
+  }
+ ]
+}
