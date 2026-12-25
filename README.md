@@ -3,23 +3,21 @@
   <img src="assets/hero-light.svg" width="100%" alt="Hoàng Quang Đạt, AI engineer in training. An agent answers three questions about my work and cites the report behind each answer.">
 </picture>
 
-I'm a student learning to build LLM agents. Most of my time goes into retrieval, getting a model to say no when it should, and testing whether a change actually helped. I also write the apps around the agents, usually in Flutter, Spring Boot or FastAPI.
+I'm a student learning to build LLM agents. Most of my time goes into retrieval, getting a model to say no when it should, and testing whether a change actually helped. I've also done computer vision, and I write the apps around the models, usually in FastAPI, Spring Boot or Next.js.
 
 ## Things I've built
 
-**[LoRA SFT on a 0.6B model](https://github.com/QDat18/K5-L3A-Track3-Day21-HoangQuangDat-2A202603808-LoRASFT)**<br>
-I fine-tuned Qwen3-0.6B to call tools, on a laptop with 6 GB of GPU memory. With the best prompt I could write, it solved 27% of the tasks three times out of three. After tuning it was 97%, and each solved task used 3.8 times fewer tokens. [Report](https://github.com/QDat18/K5-L3A-Track3-Day21-HoangQuangDat-2A202603808-LoRASFT/blob/HEAD/submission/REPORT.md)
+**MediBrief**<br>
+MediBrief reads a diabetes patient's record before a follow-up visit and writes a short summary for the doctor. Every sentence links back to where it came from. Safety warnings come from fixed clinical rules, not from the model. I led the tech side of the team: I built the agent and ran the servers. On 40 simulated cases it covered 96.7% of the facts it had to include, and 2 doctors and 8 medical and pharmacy students tried it. [Demo](https://c5-app-t111.duckdns.org) (simulated data, needs an account)
 
-**[Agent knowledge base](https://github.com/QDat18/K5-L3B-Track3-Day17-HoangQuangDat-2A202603808-GraphRagAndKnowledgeGraphs)**<br>
-I gave one model the same 110 pages in six different ways, from plain RAG to a knowledge graph. Plain RAG, split by headings, got 96% on 25 questions. The expensive options didn't clearly beat it, so I'd start with plain RAG. [Report](https://github.com/QDat18/K5-L3B-Track3-Day17-HoangQuangDat-2A202603808-GraphRagAndKnowledgeGraphs/blob/HEAD/REPORT.md)
+**[Real-time deepfake detection](https://github.com/QDat18/NCKH-ITDE)**<br>
+My research project at university. It watches a video call and flags faces that look manipulated, at 25 to 30 frames per second. It won first prize in my faculty and second prize across the university.
 
-**[Vietnamese voice agent](https://github.com/QDat18/K5-L3A-Track3-Day26-HoangQuangDat-2A202603808-VoiceAgent)**<br>
-It takes questions from students and answers them out loud, using a knowledge base. In my test it got 10 of 12 right and turned down all 4 questions it had no business answering. A reply takes about 2.9 seconds. [Evaluation](https://github.com/QDat18/K5-L3A-Track3-Day26-HoangQuangDat-2A202603808-VoiceAgent/blob/HEAD/docs/EVALUATION.md)
+**[Face recognition for attendance](https://github.com/QDat18/Attendance_tracking)**<br>
+A class team project that checks people in by camera. I trained MobileNetV2 and ResNet-50 with ArcFace loss, then moved the models to ONNX Runtime so they run on a normal CPU. It can recognize several faces at once.
 
-**[SplitDebt](https://github.com/QDat18/SplitDebt)**<br>
-An app for splitting group expenses that I built with a team, in Flutter and Spring Boot. The chat bot tries fixed rules first and only asks a model when none of them match. Nothing the model suggests is saved until someone confirms it.
-
-The first three are coursework from the AI20K program and use its starter code.
+**[Study assistant](https://github.com/QDat18/hvnh_exam)**<br>
+Part of an online exam site I wrote for students at my university. Upload a PDF or Word file and it cleans up the text, then uses Gemini or Groq to summarize it and answer questions about it. [Demo](https://hvnh-exam.vercel.app/login) (needs an account)
 
 ## Latest pushes
 
