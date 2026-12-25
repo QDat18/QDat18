@@ -1,6 +1,6 @@
 /* Phần thêm cho các trang 3D, dùng cùng style.css */
 /* Thanh đầu trang (dau.js): chọn trò bên trái, nút phụ bên phải */
-.dau { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; }
+.dauTrang { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; }
 .chonTro { display: flex; gap: 2px; padding: 4px; border-radius: 16px; background: color-mix(in srgb, var(--muc) 13%, transparent); }
 .chonTro a { display: flex; flex-direction: row; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px 0 10px; border-radius: 12px; font-size: 1rem; font-weight: 600; text-decoration: none; white-space: nowrap; transition: background-color .2s; }
 .chonTro a:hover { text-decoration: none; background: color-mix(in srgb, var(--trang) 45%, transparent); }
@@ -40,7 +40,7 @@
 .anNhin { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 @media (max-width: 640px) {
-  .dau { padding: 6px 6px; gap: 4px; } .chonTro { flex: 1; min-width: 0; padding: 3px; border-radius: 14px; gap: 0; }
+  .dauTrang { padding: 6px 6px; gap: 4px; } .chonTro { flex: 1; min-width: 0; padding: 3px; border-radius: 14px; gap: 0; }
   .chonTro a { flex: 1 1 0; min-width: 0; flex-direction: column; justify-content: center; gap: 1px; padding: 3px 0; min-height: 48px; font-size: .75rem; line-height: 1.2; } .chonTro svg { width: 24px; height: 24px; }
   .chonTro .dai { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } .chonTro .ngan { display: block; }
   .san3d { margin: 0; border-left: 0; border-right: 0; border-radius: 0; height: clamp(360px, calc(100dvh - 288px), 132vw); }

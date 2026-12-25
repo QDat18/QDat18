@@ -11,7 +11,7 @@
     ["oan", "oan-tu-ti/", "tro3", "Oẳn tù tì", '<g fill="#f7c9ad" stroke="#1d1512" stroke-width="2.2" stroke-linejoin="round"><rect x="9.8" y="2.5" width="5.4" height="17" rx="2.7" transform="rotate(-14 12.5 18)"/><rect x="16.8" y="2.5" width="5.4" height="17" rx="2.7" transform="rotate(14 19.5 18)"/><rect x="7.5" y="15" width="17" height="14" rx="6"/></g><path d="M12 21.5h6.5" stroke="#1d1512" stroke-width="2.2" stroke-linecap="round"/>']
   ];
   const tro = TRO.map(([ma, duong, khoa, ten, h]) => `<a href="${goc + duong || "./"}" ${ma === dang ? 'aria-current="page"' : ""}>${hinh(h)}<span class="dai" data-t="${khoa}">${ten}</span><span class="ngan" data-t="${khoa}n" aria-hidden="true">${ten}</span></a>`).join("");
-  nay.insertAdjacentHTML("afterend", `<header class="dau">
+  nay.insertAdjacentHTML("afterend", `<header class="dauTrang">
   <nav class="chonTro" aria-label="Trò chơi">${tro}</nav>
   <div class="phu">
     <a href="#luat">${hinh(`<path d="M16 9C13 6.5 9 6 5 6.5v18c4-.5 8 0 11 2.5 3-2.5 7-3 11-2.5v-18C23 6 19 6.5 16 9zM16 9v18"/>`, net)}<span class="anNhin" data-t="luatNut">Luật chơi</span></a>
