@@ -39,3 +39,16 @@ Part of an online exam site I wrote for students at my university. Upload a PDF 
     <img src="assets/game-light.svg" width="100%" alt="Ô ăn quan, a Vietnamese folk game. Two village children replay a recorded game between bots. Click to play.">
   </picture>
 </a>
+
+Two more games are in 3D, and Tí thinks differently in each.
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://qdat18.github.io/QDat18/game/ca-ro/"><img src="assets/play-caro.png" width="100%" alt="Five in a row in 3D. Tí sits behind a board of red X and green O pieces. Click to play."></a></td>
+    <td width="50%"><a href="https://qdat18.github.io/QDat18/game/oan-tu-ti/"><img src="assets/play-rps.png" width="100%" alt="Rock paper scissors in 3D. Tí plays scissors against an open hand. Click to play."></a></td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="https://qdat18.github.io/QDat18/game/ca-ro/">Five in a row</a></b><br>A small network that learned from 11,520 games against itself, plus a few tactics I wrote in. Together they won 42 of 60 games against my hard bot and lost 7. The network alone won 3.</td>
+    <td valign="top"><b><a href="https://qdat18.github.io/QDat18/game/oan-tu-ti/">Rock paper scissors</a></b><br>Tí starts out knowing nothing and learns your habits while you play. After each round you can see what it expected. Play truly at random and it has no edge.</td>
+  </tr>
+</table>

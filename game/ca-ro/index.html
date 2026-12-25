@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Cờ ca rô</title>
+<meta name="description" content="Chơi cờ ca rô 3D với bạn Tí, một con bot tự học bằng cách tự chơi, chạy ngay trong trình duyệt.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M7 7l18 18M25 7L7 25' stroke='%23b3261e' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mali:wght@500;700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../chung/trang.css">
+</head>
+<body class="trang3d">
+<nav class="tro" aria-label="Trò chơi"><a href="../" data-t="tro1">Ô ăn quan</a><a href="./" aria-current="page" data-t="tro2">Ca rô</a><a href="../oan-tu-ti/" data-t="tro3">Oẳn tù tì</a></nav>
+<header>
+  <h1 data-t="ten">Cờ ca rô</h1>
+  <nav>
+    <a href="#luat" data-t="luatNut">Luật chơi</a>
+    <button id="tieng" type="button" aria-pressed="true" data-t="amThanh">Âm thanh</button>
+    <button id="ngonNgu" type="button">English</button>
+  </nav>
+</header>
+<main>
+  <section class="choi" aria-labelledby="trangThai">
+    <div id="san" class="san3d">
+      <div id="luoi" role="group"></div>
+      <p id="bong" aria-hidden="true"></p>
+      <div class="goc"><button type="button" id="lui" data-t="lui">Đi lại</button><button type="button" id="nhin" aria-pressed="false" data-t="nhin">Nhìn từ trên</button></div>
+      <div class="kq" id="kq" hidden><p id="kqTo"></p><p id="kqNho"></p><button type="button" class="chinh" id="vanLai" data-t="vanMoi">Ván mới</button></div>
+    </div>
+    <p id="trangThai" role="status" aria-live="polite"></p>
+    <div class="doan1"><div class="thuoc" role="img" id="thuoc"><i></i></div><p id="doanChu"></p></div>
+  </section>
+  <section class="caiDat">
+    <fieldset><legend data-t="muc">Tí chơi mức</legend>
+      <label><input type="radio" name="muc" value="de"><span data-t="de">Dễ</span></label>
+      <label><input type="radio" name="muc" value="vua" checked><span data-t="vua">Vừa</span></label>
+      <label><input type="radio" name="muc" value="kho"><span data-t="kho">Khó</span></label>
+      <label><input type="radio" name="muc" value="hoc"><span data-t="hoc">Tự học</span></label>
+    </fieldset>
+    <fieldset><legend data-t="diTruoc">Ván sau đi trước</legend>
+      <label><input type="radio" name="truoc" value="1" checked><span data-t="ban">Bạn</span></label>
+      <label><input type="radio" name="truoc" value="2"><span data-t="ti">Tí</span></label>
+    </fieldset>
+    <button type="button" id="vanMoi" data-t="vanMoi">Ván mới</button>
+  </section>
+  <section class="bai" id="luat"></section>
+  <section class="bai" id="ve"></section>
+</main>
+<script src="luat.js"></script>
+<script src="so-do.js"></script>
+<script type="module" src="ca-ro.js"></script>
+</body>
+</html>

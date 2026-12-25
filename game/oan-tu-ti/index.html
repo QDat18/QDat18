@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Oẳn tù tì</title>
+<meta name="description" content="Chơi oẳn tù tì 3D với bạn Tí, một con bot học thói quen của bạn ngay trong lúc chơi.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='9' width='20' height='16' rx='7' fill='%23f7c9ad' stroke='%231d1512' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mali:wght@500;700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../chung/trang.css">
+<link rel="stylesheet" href="oan-tu-ti.css">
+</head>
+<body class="trang3d">
+<nav class="tro" aria-label="Trò chơi"><a href="../" data-t="tro1">Ô ăn quan</a><a href="../ca-ro/" data-t="tro2">Ca rô</a><a href="./" aria-current="page" data-t="tro3">Oẳn tù tì</a></nav>
+<header>
+  <h1 data-t="ten">Oẳn tù tì</h1>
+  <nav>
+    <a href="#luat" data-t="luatNut">Luật chơi</a>
+    <button id="tieng" type="button" aria-pressed="true" data-t="amThanh">Âm thanh</button>
+    <button id="ngonNgu" type="button">English</button>
+  </nav>
+</header>
+<main>
+  <section class="choi" aria-labelledby="trangThai">
+    <div id="san" class="san3d">
+      <div class="tiSo" id="tiSo" role="img"><span id="tenBan"></span><b id="d0">0</b><b id="d1">0</b><span id="tenTi"></span></div>
+      <p id="bong" aria-hidden="true"></p>
+      <p id="hoLon" aria-hidden="true"></p>
+      <p id="phangRa" aria-hidden="true"></p>
+      <div class="kq" id="kq" hidden><p id="kqTo"></p><p id="kqNho"></p><button type="button" class="chinh" id="vanLai" data-t="vanMoi">Ván mới</button></div>
+    </div>
+    <p id="trangThai" role="status" aria-live="polite"></p>
+    <div class="ra" id="ra" role="group"></div>
+  </section>
+  <section class="bai" id="doc"></section>
+  <section class="bai" id="luat"></section>
+  <section class="bai" id="ve"></section>
+</main>
+<script src="bot.js"></script>
+<script type="module" src="oan-tu-ti.js"></script>
+</body>
+</html>

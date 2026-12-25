@@ -1,0 +1,17 @@
+.ra { display: flex; justify-content: center; gap: 12px; padding: 10px 16px 0; }
+.ra button { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 60px; min-width: 128px; padding: 6px 20px; border-radius: 10px; border: 2.5px solid var(--vien); background: var(--trang); color: var(--chu); font: 700 1.1875rem/1.2 var(--tay); }
+.ra button svg { width: 36px; height: 36px; flex: none; }
+.ra button:hover { background: var(--ruom); color: #1d1512; } .ra button:active { transform: scale(.97); }
+.ra button[aria-disabled="true"] { opacity: .5; cursor: default; }
+.tiSo { position: absolute; left: 50%; top: 12px; transform: translateX(-50%); display: flex; align-items: center; gap: 10px; z-index: 2; background: var(--trang); border: 2.5px solid var(--vien); border-radius: 10px; padding: 4px 16px; font-weight: 600; }
+.tiSo b { font: 700 1.625rem/1.3 var(--tay); min-width: 1.4em; text-align: center; font-variant-numeric: tabular-nums; }
+.tiSo b + b { border-left: 2.5px solid var(--vien); padding-left: 10px; }
+#hoLon { position: absolute; left: 50%; top: 27%; transform: translate(-50%, -50%); font: 700 clamp(2.5rem, 9vw, 5rem)/1 var(--tay); color: var(--diep); -webkit-text-stroke: 10px var(--muc); paint-order: stroke fill; z-index: 2; pointer-events: none; }
+.trang3d #trangThai { min-height: 3.9em; }
+.thanh { display: grid; grid-template-columns: max-content 1fr 3.2em; gap: 8px 12px; align-items: center; max-width: 30em; margin: 4px 0 16px; font-variant-numeric: tabular-nums; }
+.thanh i { height: 16px; border: 2px solid var(--vien); border-radius: 4px; background: linear-gradient(var(--rom), var(--rom)) no-repeat 0 0 / var(--p) 100%; }
+.thanh span:nth-child(3n) { text-align: right; }
+.nutPhu { min-height: 44px; padding: 0 16px; border-radius: 10px; border: 2.5px solid var(--vien); background: none; font-weight: 600; }
+.bai#doc { margin-top: 32px; } .bai#luat { margin-bottom: 0; }
+.phang .san3d { aspect-ratio: 16 / 9; } #phangRa { display: none; } .phang #phangRa { display: grid; place-items: center; height: 100%; font: 700 1.5rem/1.4 var(--tay); text-align: center; padding: 60px 16px 16px; }
+@media (max-width: 640px) { .ra { gap: 8px; padding: 6px 8px 0; } .ra button { min-width: 0; flex: 1; padding: 6px; gap: 6px; } .ra button { flex-direction: column; font-size: 1rem; } .ra button svg { width: 30px; height: 30px; } .tiSo { padding: 2px 12px; } }

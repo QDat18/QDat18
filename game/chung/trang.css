@@ -1,0 +1,36 @@
+/* Phần thêm cho các trang 3D, dùng cùng style.css */
+.tro { display: flex; justify-content: center; gap: 4px; padding: 8px 8px 0; }
+.tro a { display: grid; place-items: center; min-height: 44px; padding: 0 16px; border: 2.5px solid transparent; border-radius: 10px; text-decoration: none; font-weight: 600; }
+.tro a:hover { text-decoration: underline; }
+.tro a[aria-current] { background: var(--trang); border-color: var(--vien); }
+
+.trang3d header, .trang3d main { width: 100%; max-width: 1200px; }
+.san3d { position: relative; overflow: hidden; border: 3px solid var(--vien); border-radius: 6px; margin: 0 16px; height: clamp(400px, calc(100dvh - 300px), 820px); background: var(--giay); user-select: none; -webkit-user-select: none; }
+.san3d canvas { display: block; width: 100%; height: 100%; }
+.san3d #bong { transform: translate(18px, -100%); transform-origin: 0 100%; max-width: 46%; width: max-content; z-index: 2; }
+.san3d #bong:empty { transform: translate(18px, -100%) scale(.8); }
+.san3d .kq { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); width: max-content; max-width: calc(100% - 16px); background: var(--trang); border: 3px solid var(--vien); border-radius: 10px; padding: 10px 12px 10px 18px; display: grid; grid-template-columns: 1fr auto; column-gap: 20px; align-items: center; z-index: 3; }
+.san3d .kq #kqNho { margin: 0; grid-column: 1; } .san3d .kq .chinh { grid-area: 1 / 2 / 3; }
+@media (min-width: 641px) { #luoi ~ .kq { left: 16px; top: 16px; bottom: auto; transform: none; } }
+.goc { position: absolute; right: 10px; top: 10px; display: flex; gap: 8px; z-index: 2; }
+.goc button { min-height: 44px; padding: 0 14px; border-radius: 10px; border: 2.5px solid var(--vien); background: var(--trang); color: var(--chu); font-weight: 600; }
+.goc button:active { opacity: .8; }
+.chinh { min-height: 46px; padding: 0 20px; border-radius: 10px; border: 2.5px solid var(--vien); background: var(--nut); color: #fff; font-weight: 600; }
+.chinh:active { opacity: .8; }
+
+/* Bàn phẳng: trình đọc màn hình và bàn phím dùng nó; máy không có WebGL thì hiện ra để chơi */
+#luoi { position: absolute; inset: 0; pointer-events: none; opacity: 0; display: grid; grid-template: repeat(11, 1fr) / repeat(11, 1fr); }
+#luoi button { min-width: 0; min-height: 0; padding: 0; border: 1px solid var(--vien); background: var(--diep); color: #1d1512; font: 700 clamp(.875rem, 4vw, 1.5rem)/1 var(--tay); }
+.phang .san3d { height: auto; aspect-ratio: 1; max-width: 620px; margin: 0 auto; }
+.phang #luoi { opacity: 1; pointer-events: auto; }
+.phang #luoi [data-q="1"] { color: #b3261e; } .phang #luoi [data-q="2"] { color: #2f6b34; } .phang #luoi .vua { background: #f8e08a; }
+.phang .goc { display: none; }
+.anNhin { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+@media (max-width: 640px) {
+  .trang3d h1 { font-size: 1.25rem; white-space: normal; } .trang3d header nav button { white-space: nowrap; }
+  .tro { gap: 0; padding: 4px 4px 0; } .tro a { padding: 0 9px; font-size: .875rem; }
+  .san3d { margin: 0; border-left: 0; border-right: 0; border-radius: 0; height: clamp(360px, calc(100dvh - 330px), 132vw); }
+  .san3d .kq { bottom: 8px; } .san3d #kqTo { font-size: 1.125rem; } .san3d #kqNho { font-size: .8125rem; }
+  .goc { right: 6px; top: 6px; } .goc button { padding: 0 10px; font-size: .875rem; }
+}

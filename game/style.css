@@ -11,7 +11,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 :focus-visible { outline: 3px solid var(--diep); outline-offset: 2px; box-shadow: 0 0 0 6px var(--muc); }
 
 /* Trên máy tính cả bàn chơi nằm gọn trong một màn hình */
-header, main { width: min(100%, max(560px, (100dvh - 236px) * 1.538)); max-width: 1200px; margin: 0 auto; }
+header, main { width: min(100%, max(560px, (100dvh - 290px) * 1.538)); max-width: 1200px; margin: 0 auto; }
 header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px 8px; }
 h1 { margin: 0; font: 700 1.75rem/1.2 var(--tay); }
 nav { display: flex; gap: 4px; }
